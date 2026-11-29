@@ -9,7 +9,7 @@
 
 <div align="center">
 
-### Heya there 👋
+<h1>Heya there 👋</h1>
 
 I'm Shenton (Shentao) Yan — a postgraduate student in Low-Altitude Economics at The Hong Kong Polytechnic University, after an undergraduate degree in Supply Chain Management at Shenzhen University.
 
@@ -17,7 +17,10 @@ I work on operations research and mechanism design, and I keep wandering into bl
 
 </div>
 
-<h3 align="center">🔭 Recent projects (auto-updated from GitHub):</h3>
+---
+
+<h2 align="center">🔭 Recent projects</h2>
+<p align="center"><sub>Auto-updated from GitHub</sub></p>
 
 <!-- recent-projects:start -->
 - [auction-gan-lab](https://github.com/shentonyan/auction-gan-lab), Recent experiments and development. ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat&logo=javascript&logoColor=black) <sub>updated 2026-11-29</sub>
@@ -28,24 +31,30 @@ I work on operations research and mechanism design, and I keep wandering into bl
 - [bitcoin-flow-monitor](https://github.com/shentonyan/bitcoin-flow-monitor), 一个采用 Apple 风格设计的比特币交易监测仪表盘，能够查询地址并实时展示 UTXO 交易流向。 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) <sub>updated 2026-11-26</sub>
 <!-- recent-projects:end -->
 
-<h3 align="center">🧪 Research threads, not all of them repositories yet:</h3>
+---
 
-- Low-altitude logistics: network design, congestion at landing points, and resilience in megacity drone delivery
-- Auction and market design for construction and demolition waste trading in Shenzhen, including a differentiable mechanism-design benchmark
-- Multi-agent AI and its governance — I've been reading the Ethereum standards for agent memory, including ERC-8350
-- Community co-governance with [NaturalDAO], where I contribute to the PoL2 documents
-- Cyber-Physical Internet: a source-traceable literature map of digital–physical integration in logistics
+<h2 align="center">🧪 Research threads</h2>
+<p align="center"><sub>Not all of them repositories yet</sub></p>
 
-<h3 align="center">🗂️ And a few more:</h3>
+|  |  |
+| --- | --- |
+| Low-altitude logistics: network design, congestion at landing points, and resilience in megacity drone delivery | Multi-agent AI and its governance — I've been reading the Ethereum standards for agent memory, including ERC-8350 |
+| Auction and market design for construction and demolition waste trading in Shenzhen, including a differentiable mechanism-design benchmark | Community co-governance with [NaturalDAO], where I contribute to the PoL2 documents |
+|  | Cyber-Physical Internet: a source-traceable literature map of digital–physical integration in logistics |
 
-- [pol2-governance-compiler], turns PoL2 governance documents into checkable rules ![python]
-- [pol2-jev-honesty], honesty probes for typed-decision models ![python]
-- [pol2-laya-studio], a workbench for the PoL2 experiments ![python]
-- [agent-governance-lab], an auditable harness for experiments on agent governance artifacts ![python]
-- [cpi-research-dataset], a source-traceable index of Cyber-Physical Internet research
+---
+
+<h2 align="center">🗂️ And a few more</h2>
+
+| Project |  |  |
+| --- | --- | --- |
+| [pol2-governance-compiler] | turns PoL2 governance documents into checkable rules | ![python] |
+| [pol2-jev-honesty] | honesty probes for typed-decision models | ![python] |
+| [pol2-laya-studio] | a workbench for the PoL2 experiments | ![python] |
+| [agent-governance-lab] | an auditable harness for experiments on agent governance artifacts | ![python] |
+| [cpi-research-dataset] | a source-traceable index of Cyber-Physical Internet research |  |
 
 Older coursework, experiments, and forks are in the [repository list].
-
 
 <div align="center">
 
