@@ -23,12 +23,12 @@ I work on operations research and mechanism design, and I keep wandering into bl
 <p align="center"><sub>Auto-updated from GitHub</sub></p>
 
 <!-- recent-projects:start -->
+- [continuous-curvature](https://github.com/shentonyan/continuous-curvature), Recent experiments and development. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) <sub>updated 2026-11-30</sub>
+- [dao-governance-replication](https://github.com/shentonyan/dao-governance-replication), Recent experiments and development. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) <sub>updated 2026-11-29</sub>
+- [pol2-agent-ballot](https://github.com/shentonyan/pol2-agent-ballot), IVXV-inspired sealed, auditable ballots for agent decisions in PoL2 / NaturalDAO. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) <sub>updated 2026-11-29</sub>
+- [reverse-engineer-a-paper](https://github.com/shentonyan/reverse-engineer-a-paper), Scroll-driven bilingual explainer on writing science papers; [live demo](https://shentonyan.github.io/reverse-engineer-a-paper/) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat&logo=javascript&logoColor=black) <sub>updated 2026-11-29</sub>
 - [auction-gan-lab](https://github.com/shentonyan/auction-gan-lab), Recent experiments and development. ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat&logo=javascript&logoColor=black) <sub>updated 2026-11-29</sub>
 - [ExpoRide](https://github.com/shentonyan/ExpoRide), Privacy-preserving, exposure-aware routing and incentives for food-delivery cyclists. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) <sub>updated 2026-11-28</sub>
-- [continuous-curvature](https://github.com/shentonyan/continuous-curvature), Recent experiments and development. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) <sub>updated 2026-11-28</sub>
-- [Cathay-Hackathon-2026-TeamE507](https://github.com/shentonyan/Cathay-Hackathon-2026-TeamE507), Cathay Hackathon 2026 E507 团队代码与演示 | Team E507 code, experiments and demos. ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat&logo=javascript&logoColor=black) <sub>updated 2026-11-28</sub>
-- [sealed-bid-award-erc](https://github.com/shentonyan/sealed-bid-award-erc), Recent experiments and development. ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white) <sub>updated 2026-11-27</sub>
-- [bitcoin-flow-monitor](https://github.com/shentonyan/bitcoin-flow-monitor), 一个采用 Apple 风格设计的比特币交易监测仪表盘，能够查询地址并实时展示 UTXO 交易流向。 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) <sub>updated 2026-11-26</sub>
 <!-- recent-projects:end -->
 
 ---
