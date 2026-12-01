@@ -42,7 +42,7 @@ export function renderProjects(username, repositories) {
     const language = escapeText(repo.language || "Unclassified");
     const icon = icons.get(repo.language) || "code";
     const url = `https://github.com/${username}/${encodeURIComponent(slug)}`;
-    rows.push(`<p><a href="${url}"><img src="assets/languages/${icon}.svg" alt="${language}" title="${language}" width="20" height="20"> &nbsp;<strong>${escapeText(title)}</strong></a> · ${escapeText(text)}</p>`);
+    rows.push(`<p><a href="${url}"><img src="assets/languages/${icon}.svg" alt="${language}" title="${language}" align="middle" width="40" height="40"> &nbsp;<strong>${escapeText(title)}</strong></a> · ${escapeText(text)}</p>`);
   }
   return rows.join("\n\n");
 }
