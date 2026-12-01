@@ -1,66 +1,56 @@
-<h1>
+<a href="https://ascii.rest/black-prism/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner/shenton-earthrise-still.png">
-    <img src="assets/banner/shenton-earthrise.gif" alt="Shenton Yan, Hong Kong. An ASCII Earth rises above the lunar horizon." width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner/black-prism.png">
+    <img src="assets/banner/black-prism.gif" alt="An ASCII prism splits a beam of white light into a rainbow." width="100%">
   </picture>
-</h1>
+</a>
 
-I’m **Shenton (Shentao) Yan**, a postgraduate student in Low-Altitude Economics at The Hong Kong Polytechnic University. I study queues at drone landing sites and how auction rules shape recyclers’ bids for construction and demolition waste in Shenzhen.
+I’m **Shenton (Shentao) Yan**, a postgraduate student in Low-Altitude Economics at The Hong Kong Polytechnic University. I study queues at drone landing sites and auction design for construction and demolition waste in Shenzhen. I studied Supply Chain Management at Shenzhen University and write in English and Chinese.
 
-My background is in Supply Chain Management at Shenzhen University. My research toolkit includes `Python`, `Solidity`, `R` and `MATLAB`. I write in English and Chinese.
-
-## GitHub overview
+My research tools include `Python`, `Solidity`, `R` and `MATLAB`.
 
 <!-- github-overview:start -->
 [**24 stars received**](https://github.com/shentonyan?tab=repositories&sort=stargazers) across [**77 public repositories**](https://github.com/shentonyan?tab=repositories) · [**205** public repos starred by me](https://github.com/shentonyan?tab=stars)
 
-### Most-used languages
+<img src="assets/language-share.svg" alt="Language distribution by code size across public non-fork repositories" width="100%" height="8">
 
-<img src="assets/language-share.svg" alt="Language distribution by code size" width="100%" height="12">
-
-**HTML** 28.1% · **Python** 27.0% · **TypeScript** 13.0% · **JavaScript** 9.5% · **TeX** 8.3% · **Jupyter Notebook** 6.0% · **Other** 8.1%
-
-<sub>Share of language bytes in my public, non-fork repositories, as counted by GitHub.</sub>
-
-## Featured repositories
-
-| Project | Primary language | Stars |
-| --- | --- | ---: |
-| **[BidLab](https://github.com/shentonyan/auction-gan-lab)**<br>Interactive first- and second-price auctions · [Demo](https://shentonyan.github.io/auction-gan-lab/) | JavaScript | [1](https://github.com/shentonyan/auction-gan-lab/stargazers) |
-| **[Sealed-bid Award ERC](https://github.com/shentonyan/sealed-bid-award-erc)**<br>Draft Ethereum standard for agent task tenders | Solidity | [2](https://github.com/shentonyan/sealed-bid-award-erc/stargazers) |
-| **[Veil Tender](https://github.com/shentonyan/veil-tender)**<br>Confidential sealed-bid auctions for AI agents · [Demo](https://shentonyan.github.io/veil-tender/) | JavaScript | [0](https://github.com/shentonyan/veil-tender/stargazers) |
-| **[PoL2 Agent Ballot](https://github.com/shentonyan/pol2-agent-ballot)**<br>Sealed agent votes with a tally anyone can verify · [Demo](https://shentonyan.github.io/pol2-agent-ballot/) | Python | [1](https://github.com/shentonyan/pol2-agent-ballot/stargazers) |
-| **[PoL2 Laya Studio](https://github.com/shentonyan/pol2-laya-studio)**<br>A workbench for PoL2 experiments | Python | [2](https://github.com/shentonyan/pol2-laya-studio/stargazers) |
-| **[PoL2 Jev Honesty](https://github.com/shentonyan/pol2-jev-honesty)**<br>Honesty probes for typed decisions | Python | [2](https://github.com/shentonyan/pol2-jev-honesty/stargazers) |
-| **[SubQ Decision Lab](https://github.com/shentonyan/subq-decision-lab)**<br>Accuracy, calibration and sensitivity to wording | Python | [1](https://github.com/shentonyan/subq-decision-lab/stargazers) |
-| **[Autoscientists](https://github.com/shentonyan/autoscientists)**<br>An automated research workflow from idea to pull request | Python | [1](https://github.com/shentonyan/autoscientists/stargazers) |
-| **[DAO Governance Replication](https://github.com/shentonyan/dao-governance-replication)**<br>Replication of a study on DAO deliberation and voting | Python | [1](https://github.com/shentonyan/dao-governance-replication/stargazers) |
-| **[Reverse-Engineer a Paper](https://github.com/shentonyan/reverse-engineer-a-paper)**<br>A bilingual, sentence-by-sentence guide to scientific writing · [Demo](https://shentonyan.github.io/reverse-engineer-a-paper/) | JavaScript | [1](https://github.com/shentonyan/reverse-engineer-a-paper/stargazers) |
-| **[ExpoRide](https://github.com/shentonyan/ExpoRide)**<br>Travel time and pollution exposure on simulated Hong Kong delivery routes | Python | [0](https://github.com/shentonyan/ExpoRide/stargazers) |
+<sub>Languages by code size · HTML 28.1% · Python 27.0% · TypeScript 13.0% · JavaScript 9.5% · TeX 8.3% · Jupyter Notebook 6.0% · Other 8.1%</sub>
 <!-- github-overview:end -->
 
-## Recently updated
+## Projects
 
-<!-- recent-projects:start -->
-- [continuous-curvature](https://github.com/shentonyan/continuous-curvature) · Python · 2026-11-30 · [★ 0](https://github.com/shentonyan/continuous-curvature/stargazers)
-- [dao-governance-replication](https://github.com/shentonyan/dao-governance-replication) · Python · 2026-11-29 · [★ 1](https://github.com/shentonyan/dao-governance-replication/stargazers)
-- [pol2-agent-ballot](https://github.com/shentonyan/pol2-agent-ballot) · Python · 2026-11-29 · [★ 1](https://github.com/shentonyan/pol2-agent-ballot/stargazers)<br>
-  IVXV-inspired sealed, auditable ballots for agent decisions in PoL2 / NaturalDAO
-- [reverse-engineer-a-paper](https://github.com/shentonyan/reverse-engineer-a-paper) · JavaScript · 2026-11-29 · [★ 1](https://github.com/shentonyan/reverse-engineer-a-paper/stargazers)<br>
-  Scroll-driven bilingual explainer on writing science papers · [Project site](https://shentonyan.github.io/reverse-engineer-a-paper/)
-- [auction-gan-lab](https://github.com/shentonyan/auction-gan-lab) · JavaScript · 2026-11-29 · [★ 1](https://github.com/shentonyan/auction-gan-lab/stargazers)
-- [ExpoRide](https://github.com/shentonyan/ExpoRide) · Python · 2026-11-28 · [★ 0](https://github.com/shentonyan/ExpoRide/stargazers)<br>
-  Privacy-preserving, exposure-aware routing and incentives for food-delivery cyclists
-<!-- recent-projects:end -->
+<!-- projects:start -->
+<p><a href="https://github.com/shentonyan/auction-gan-lab"><img src="assets/languages/javascript.svg" alt="JavaScript" title="JavaScript" width="20" height="20"> &nbsp;<strong>BidLab</strong></a> · See how bids change when you switch auction rules.</p>
 
-[Browse all repositories](https://github.com/shentonyan?tab=repositories)
+<p><a href="https://github.com/shentonyan/continuous-curvature"><img src="assets/languages/python.svg" alt="Python" title="Python" width="20" height="20"> &nbsp;<strong>Continuous Curvature</strong></a> · Explore where curvature jumps in rounded corners and letterforms.</p>
 
-## Research notebooks
+<p><a href="https://github.com/shentonyan/ExpoRide"><img src="assets/languages/python.svg" alt="Python" title="Python" width="20" height="20"> &nbsp;<strong>ExpoRide</strong></a> · Compare journey time and pollution exposure on simulated Hong Kong delivery routes.</p>
 
-**Urban logistics.** [ExpoRide](https://github.com/shentonyan/ExpoRide) compares travel time and estimated pollution exposure on simulated delivery routes in Hong Kong. I keep a [Cyber-Physical Internet reading list](https://github.com/shentonyan/cpi-research-dataset) on how digital decisions translate into physical freight movements.
+<p><a href="https://github.com/shentonyan/pol2-agent-ballot"><img src="assets/languages/python.svg" alt="Python" title="Python" width="20" height="20"> &nbsp;<strong>PoL2 Agent Ballot</strong></a> · Cast sealed votes and independently verify the tally.</p>
 
-**Agent governance.** I contribute to the PoL2 documents at [NaturalDAO](https://github.com/naturaldao/NaturalDAO). The [governance compiler](https://github.com/shentonyan/pol2-governance-compiler) turns those documents into checkable rules. Related experiments include [honesty probes](https://github.com/shentonyan/pol2-jev-honesty), an [audit harness](https://github.com/shentonyan/agent-governance-lab), and the [PoL2 workbench](https://github.com/shentonyan/pol2-laya-studio).
+<p><a href="https://github.com/shentonyan/reverse-engineer-a-paper"><img src="assets/languages/javascript.svg" alt="JavaScript" title="JavaScript" width="20" height="20"> &nbsp;<strong>Reverse-Engineer a Paper</strong></a> · Explore how a scientific paper builds its argument, sentence by sentence.</p>
 
----
+<p><a href="https://github.com/shentonyan/sealed-bid-award-erc"><img src="assets/languages/solidity.svg" alt="Solidity" title="Solidity" width="20" height="20"> &nbsp;<strong>Sealed-bid Award ERC</strong></a> · A draft Ethereum standard defines how agents award tasks by sealed bid.</p>
 
-<sub>Cover animation adapted from <a href="https://ascii.rest/earthrise/">earthrise</a> by <a href="https://github.com/bas3line">@bas3line</a> · <a href="assets/banner/NOTICE.md">MIT notice</a> · <a href="assets/earthrise/">My ASCII renderer</a></sub>
+<p><a href="https://github.com/shentonyan/veil-tender"><img src="assets/languages/javascript.svg" alt="JavaScript" title="JavaScript" width="20" height="20"> &nbsp;<strong>Veil Tender</strong></a> · Run a task auction where agents keep their bids confidential.</p>
+
+<p><a href="https://github.com/shentonyan/subq-decision-lab"><img src="assets/languages/python.svg" alt="Python" title="Python" width="20" height="20"> &nbsp;<strong>SubQ Decision Lab</strong></a> · Test how wording changes a model’s decisions and confidence.</p>
+
+<p><a href="https://github.com/shentonyan/autoscientists"><img src="assets/languages/python.svg" alt="Python" title="Python" width="20" height="20"> &nbsp;<strong>Autoscientists</strong></a> · Follow a research idea through an automated workflow to a pull request.</p>
+
+<p><a href="https://github.com/shentonyan/dao-governance-replication"><img src="assets/languages/python.svg" alt="Python" title="Python" width="20" height="20"> &nbsp;<strong>DAO Governance Replication</strong></a> · Reproduce a study of how DAOs deliberate and vote.</p>
+
+<p><a href="https://github.com/shentonyan/pol2-laya-studio"><img src="assets/languages/python.svg" alt="Python" title="Python" width="20" height="20"> &nbsp;<strong>PoL2 Laya Studio</strong></a> · Run PoL2 governance experiments in a shared workbench.</p>
+
+<p><a href="https://github.com/shentonyan/pol2-jev-honesty"><img src="assets/languages/python.svg" alt="Python" title="Python" width="20" height="20"> &nbsp;<strong>PoL2 Jev Honesty</strong></a> · Probe honesty in models that make typed decisions.</p>
+
+<p><a href="https://github.com/shentonyan/pol2-governance-compiler"><img src="assets/languages/python.svg" alt="Python" title="Python" width="20" height="20"> &nbsp;<strong>PoL2 Governance Compiler</strong></a> · Turn governance documents into rules that can be checked.</p>
+
+<p><a href="https://github.com/shentonyan/agent-governance-lab"><img src="assets/languages/python.svg" alt="Python" title="Python" width="20" height="20"> &nbsp;<strong>Agent Governance Lab</strong></a> · Run and audit experiments on agent governance.</p>
+
+<p><a href="https://github.com/shentonyan/cpi-research-dataset"><img src="assets/languages/html5.svg" alt="HTML" title="HTML" width="20" height="20"> &nbsp;<strong>Cyber-Physical Internet Dataset</strong></a> · Trace research on digital routing and physical freight back to its sources.</p>
+<!-- projects:end -->
+
+[All repositories](https://github.com/shentonyan?tab=repositories)
+
+<sub><a href="https://ascii.rest/black-prism/">Black Prism</a> by @bas3line, from an idea by @satvikxs · <a href="assets/banner/NOTICE.md">Art licence</a> · <a href="https://devicon.dev/">Devicon</a> language icons</sub>

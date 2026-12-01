@@ -1,16 +1,51 @@
 const projects = [
-  ["auction-gan-lab", "BidLab", "Interactive first- and second-price auctions", "https://shentonyan.github.io/auction-gan-lab/"],
-  ["sealed-bid-award-erc", "Sealed-bid Award ERC", "Draft Ethereum standard for agent task tenders"],
-  ["veil-tender", "Veil Tender", "Confidential sealed-bid auctions for AI agents", "https://shentonyan.github.io/veil-tender/"],
-  ["pol2-agent-ballot", "PoL2 Agent Ballot", "Sealed agent votes with a tally anyone can verify", "https://shentonyan.github.io/pol2-agent-ballot/"],
-  ["pol2-laya-studio", "PoL2 Laya Studio", "A workbench for PoL2 experiments"],
-  ["pol2-jev-honesty", "PoL2 Jev Honesty", "Honesty probes for typed decisions"],
-  ["subq-decision-lab", "SubQ Decision Lab", "Accuracy, calibration and sensitivity to wording"],
-  ["autoscientists", "Autoscientists", "An automated research workflow from idea to pull request"],
-  ["dao-governance-replication", "DAO Governance Replication", "Replication of a study on DAO deliberation and voting"],
-  ["reverse-engineer-a-paper", "Reverse-Engineer a Paper", "A bilingual, sentence-by-sentence guide to scientific writing", "https://shentonyan.github.io/reverse-engineer-a-paper/"],
-  ["ExpoRide", "ExpoRide", "Travel time and pollution exposure on simulated Hong Kong delivery routes"],
+  ["auction-gan-lab", "BidLab", "See how bids change when you switch auction rules."],
+  ["continuous-curvature", "Continuous Curvature", "Explore where curvature jumps in rounded corners and letterforms."],
+  ["ExpoRide", "ExpoRide", "Compare journey time and pollution exposure on simulated Hong Kong delivery routes."],
+  ["pol2-agent-ballot", "PoL2 Agent Ballot", "Cast sealed votes and independently verify the tally."],
+  ["reverse-engineer-a-paper", "Reverse-Engineer a Paper", "Explore how a scientific paper builds its argument, sentence by sentence."],
+  ["sealed-bid-award-erc", "Sealed-bid Award ERC", "A draft Ethereum standard defines how agents award tasks by sealed bid."],
+  ["veil-tender", "Veil Tender", "Run a task auction where agents keep their bids confidential."],
+  ["subq-decision-lab", "SubQ Decision Lab", "Test how wording changes a model’s decisions and confidence."],
+  ["autoscientists", "Autoscientists", "Follow a research idea through an automated workflow to a pull request."],
+  ["dao-governance-replication", "DAO Governance Replication", "Reproduce a study of how DAOs deliberate and vote."],
+  ["pol2-laya-studio", "PoL2 Laya Studio", "Run PoL2 governance experiments in a shared workbench."],
+  ["pol2-jev-honesty", "PoL2 Jev Honesty", "Probe honesty in models that make typed decisions."],
+  ["pol2-governance-compiler", "PoL2 Governance Compiler", "Turn governance documents into rules that can be checked."],
+  ["agent-governance-lab", "Agent Governance Lab", "Run and audit experiments on agent governance."],
+  ["cpi-research-dataset", "Cyber-Physical Internet Dataset", "Trace research on digital routing and physical freight back to its sources."],
 ];
+
+const icons = new Map(Object.entries({ Python: "python", JavaScript: "javascript", HTML: "html5", Solidity: "solidity" }));
+
+function escapeText(value) {
+  return value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+}
+
+export function renderProjects(username, repositories) {
+  const eligible = repositories.filter(repo => !repo.private && !repo.fork && !repo.archived &&
+    repo.name !== username && repo.name !== `${username}.github.io`);
+  const byName = new Map(eligible.map(repo => [repo.name, repo]));
+  const entries = new Map(projects.map(([slug, title, text]) => [slug, { title, text }]));
+  const recent = eligible.slice().sort((a, b) => Date.parse(b.pushed_at) - Date.parse(a.pushed_at)).slice(0, 6);
+  for (const repo of recent) {
+    const text = repo.description?.replace(/\s*[·|]\s*Built with Manus\.?\s*$/i, "").replace(/\s+/g, " ").trim();
+    if (text && !entries.has(repo.name)) {
+      const sentence = text.match(/^.*?[.!?。！？](?=\s|$)/u)?.[0] ?? text;
+      entries.set(repo.name, { title: repo.name, text: sentence });
+    }
+  }
+  const rows = [];
+  for (const [slug, { title, text }] of entries) {
+    const repo = byName.get(slug);
+    if (!repo) continue;
+    const language = escapeText(repo.language || "Unclassified");
+    const icon = icons.get(repo.language) || "code";
+    const url = `https://github.com/${username}/${encodeURIComponent(slug)}`;
+    rows.push(`<p><a href="${url}"><img src="assets/languages/${icon}.svg" alt="${language}" title="${language}" width="20" height="20"> &nbsp;<strong>${escapeText(title)}</strong></a> · ${escapeText(text)}</p>`);
+  }
+  return rows.join("\n\n");
+}
 
 const colors = {
   HTML: "#e34c26", Python: "#3572A5", TypeScript: "#3178c6", JavaScript: "#f1e05a",
@@ -68,22 +103,9 @@ export function renderLanguageBar(breakdown) {
 export function renderOverview(username, repositories, breakdown, starredCount) {
   const base = `https://github.com/${username}`;
   const stars = repositories.reduce((n, repo) => n + repo.stargazers_count, 0);
-  const byName = new Map(repositories.map(repo => [repo.name, repo]));
-  const featured = [];
-  for (const [slug, title, description, demo] of projects) {
-    const repo = byName.get(slug);
-    if (!repo) continue;
-    const url = `${base}/${slug}`;
-    const demoLink = demo ? ` · [Demo](${demo})` : "";
-    featured.push(`| **[${title}](${url})**<br>${description}${demoLink} | ${repo.language || "—"} | [${repo.stargazers_count}](${url}/stargazers) |`);
-  }
-  const languages = breakdown.map(({ name, share }) => `**${name}** ${(share * 100).toFixed(1)}%`).join(" · ");
+  const languages = breakdown.map(({ name, share }) => `${escapeText(name)} ${(share * 100).toFixed(1)}%`).join(" · ");
   return [
     `[**${stars} stars received**](${base}?tab=repositories&sort=stargazers) across [**${repositories.length} public repositories**](${base}?tab=repositories) · [**${starredCount}** public repos starred by me](${base}?tab=stars)`,
-    "### Most-used languages",
-    ...(breakdown.length ? ['<img src="assets/language-share.svg" alt="Language distribution by code size" width="100%" height="12">', languages] : []),
-    "<sub>Share of language bytes in my public, non-fork repositories, as counted by GitHub.</sub>",
-    "## Featured repositories",
-    ["| Project | Primary language | Stars |", "| --- | --- | ---: |", ...featured].join("\n"),
+    ...(breakdown.length ? ['<img src="assets/language-share.svg" alt="Language distribution by code size across public non-fork repositories" width="100%" height="8">', `<sub>Languages by code size · ${languages}</sub>`] : []),
   ].join("\n\n");
 }

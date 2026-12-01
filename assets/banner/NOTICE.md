@@ -1,5 +1,10 @@
 # Banner notice
 
+`black-prism.gif` and `black-prism.png` are exports from the original
+[Black Prism](https://ascii.rest/black-prism/) by
+[@bas3line](https://github.com/bas3line), with the design idea credited to
+[@satvikxs](https://github.com/satvikxs). The licence below covers this work.
+
 `earthrise-ascii-rest.gif` (and the smaller `earthrise-ascii-rest-small.gif`)
 are recordings of the **earthrise** piece from
 [ascii.rest](https://ascii.rest/earthrise/), an animated ASCII art gallery by
@@ -9,7 +14,7 @@ it — hence this file.
 
 Source project: <https://github.com/bas3line/ascii>
 
-The profile cover (`shenton-earthrise.gif`) pairs this recording with a
+The earlier profile cover (`shenton-earthrise.gif`) pairs this recording with a
 typographic nameplate. `shenton-earthrise-still.png` is the still version
 for readers who prefer reduced motion.
 
