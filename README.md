@@ -1,21 +1,14 @@
-<div align="center">
+# Shenton (Shentao) Yan
 
-<!-- Banner: the "earthrise" piece from ascii.rest (MIT, @bas3line) — see assets/banner/NOTICE.md.
-     To use the original renderer in assets/earthrise/ instead, swap the path below
-     for assets/earthrise/earthrise.gif. -->
-<a href="https://ascii.rest/earthrise/"><img src="assets/banner/earthrise-ascii-rest.gif" alt="ASCII animation: the Earth rising over a cratered lunar horizon, drawn in halftone dots" width="100%"></a>
+I'm a postgraduate student in **Low-Altitude Economics** at The Hong Kong Polytechnic University. I study why delivery drones have to wait to land and how to design auctions for construction waste in Shenzhen.
 
-</div>
+[Agent voting experiments][pol2-agent-ballot] · [Cyber-Physical Internet dataset][cpi-research-dataset] · [All repositories][repository list]
 
-<div align="center">
+<p align="center">
+  <a href="https://ascii.rest/earthrise/"><img src="assets/banner/earthrise-ascii-rest.gif" width="720" alt="The Earth rises over a cratered lunar horizon in animated ASCII halftone dots."></a>
+</p>
 
-<h1>Heya there 👋</h1>
-
-I'm Shenton (Shentao) Yan — a postgraduate student in Low-Altitude Economics at The Hong Kong Polytechnic University, after an undergraduate degree in Supply Chain Management at Shenzhen University.
-
-I work on operations research and mechanism design, and I keep wandering into blockchain standards and multi-agent AI. I write in both English and Chinese.
-
-</div>
+I studied Supply Chain Management at Shenzhen University before moving into operations research and mechanism design. On GitHub, I also explore blockchain standards and multi-agent AI. I write in English and Chinese.
 
 ---
 
