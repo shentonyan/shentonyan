@@ -1,10 +1,10 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
+import { loadOverview, languageBreakdown, renderLanguageBar, renderOverview } from "./profile-overview.mjs";
 
 const USERNAME = process.env.PROFILE_USERNAME || "shentonyan";
 const README_URL = new URL("../../README.md", import.meta.url);
-const START_MARKER = "<!-- recent-projects:start -->";
-const END_MARKER = "<!-- recent-projects:end -->";
+const LANGUAGE_BAR = new URL("../../assets/language-share.svg", import.meta.url);
 const EXCLUDED_REPOSITORIES = new Set([USERNAME, `${USERNAME}.github.io`]);
 
 function escapeMarkdown(text) {
@@ -55,24 +55,27 @@ export function renderRecentProjects(repositories, limit = 6) {
         .filter(Boolean).map(escapeMarkdown).join(" · ");
       const details = [escapeMarkdown(repositoryDescription(repository)), liveDemoUrl(repository.homepage)]
         .filter(Boolean).join(" · ");
-      const heading = `- ${project} · ${metadata}`;
+      const stars = `[★ ${repository.stargazers_count}](https://github.com/${USERNAME}/${repository.name}/stargazers)`;
+      const heading = `- ${project} · ${metadata} · ${stars}`;
       return details ? `${heading}<br>\n  ${details}` : heading;
     })
     .join("\n");
 }
 
-export function updateReadme(readme, projects) {
-  const start = readme.indexOf(START_MARKER);
-  const end = readme.indexOf(END_MARKER);
+export function updateReadme(readme, projects, section = "recent-projects") {
+  const startMarker = `<!-- ${section}:start -->`;
+  const endMarker = `<!-- ${section}:end -->`;
+  const start = readme.indexOf(startMarker);
+  const end = readme.indexOf(endMarker);
   if (start === -1 || end === -1 || end < start) {
-    throw new Error("Recent-project markers are missing from README.md");
+    throw new Error(`${section} markers are missing from README.md`);
   }
-  return `${readme.slice(0, start + START_MARKER.length)}\n${projects}\n${readme.slice(end)}`;
+  return `${readme.slice(0, start + startMarker.length)}\n${projects}\n${readme.slice(end)}`;
 }
 
-async function main() {
+async function getJson(path) {
   const response = await fetch(
-    `https://api.github.com/users/${USERNAME}/repos?per_page=100&sort=pushed`,
+    `https://api.github.com${path}`,
     {
       headers: {
         Accept: "application/vnd.github+json",
@@ -87,12 +90,19 @@ async function main() {
     throw new Error(`GitHub API returned ${response.status}: ${await response.text()}`);
   }
 
-  const repositories = await response.json();
+  return response.json();
+}
+
+export async function refreshProfile(request = getJson) {
+  const { repositories, languageBytes, starredCount } = await loadOverview(USERNAME, request);
+  const breakdown = languageBreakdown(languageBytes);
   const readme = await readFile(README_URL, "utf8");
-  const updated = updateReadme(readme, renderRecentProjects(repositories));
+  const overview = updateReadme(readme, renderOverview(USERNAME, repositories, breakdown, starredCount), "github-overview");
+  const updated = updateReadme(overview, renderRecentProjects(repositories));
+  await writeFile(LANGUAGE_BAR, renderLanguageBar(breakdown));
   if (updated !== readme) await writeFile(README_URL, updated);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  await main();
+  await refreshProfile();
 }

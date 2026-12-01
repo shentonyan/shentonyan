@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { renderRecentProjects, updateReadme } from "./update-recent-projects.mjs";
+import { loadOverview, languageBreakdown, renderOverview } from "./profile-overview.mjs";
 
 const repository = (name, pushed_at, overrides = {}) => ({
   name,
@@ -8,6 +9,7 @@ const repository = (name, pushed_at, overrides = {}) => ({
   description: `${name} description`,
   homepage: null,
   language: "TypeScript",
+  stargazers_count: 0,
   private: false,
   fork: false,
   archived: false,
@@ -61,9 +63,31 @@ test("omits missing descriptions and languages and ignores an unsafe homepage", 
     repository("finished", "2026-11-25T12:00:00Z", { description: "Finished。" }),
   ]);
 
-  assert.equal(rendered.split("\n")[0], "- [new-project](https://github.com/shentonyan/new-project) · 2026-11-26");
+  assert.equal(rendered.split("\n")[0], "- [new-project](https://github.com/shentonyan/new-project) · 2026-11-26 · [★ 0](https://github.com/shentonyan/new-project/stargazers)");
   assert.match(rendered, /Finished。/);
   assert.doesNotMatch(rendered, /Finished。\.|Finished\.\./);
+});
+
+test("counts stars across all public pages and ranks language bytes from non-forks only", async () => {
+  const forks = Array.from({ length: 99 }, (_, n) => ({
+    name: `fork-${n}`, fork: true, stargazers_count: 1,
+  }));
+  const original = { name: "pol2-laya-studio", full_name: "user/pol2-laya-studio", language: "Python", stargazers_count: 2 };
+  const data = await loadOverview("user", async url => {
+    if (url.startsWith("/users/user/starred?")) return [{ private: false }, { private: true }];
+    if (url.endsWith("page=1")) return [...forks, { private: true, stargazers_count: 40 }];
+    if (url.endsWith("page=2")) return [original];
+    assert.equal(url, "/repos/user/pol2-laya-studio/languages");
+    return { Python: 600, JavaScript: 400 };
+  });
+  const breakdown = languageBreakdown(data.languageBytes);
+  assert.deepEqual(breakdown, [{ name: "Python", share: 0.6 }, { name: "JavaScript", share: 0.4 }]);
+  const output = renderOverview("user", data.repositories, breakdown, data.starredCount);
+  assert.match(output, /\*\*1\*\* public repos starred by me/);
+  assert.match(output, /101 stars received/);
+  assert.match(output, /100 public repositories/);
+  assert.match(output, /Python \| \[2\]\(https:\/\/github.com\/user\/pol2-laya-studio\/stargazers\)/);
+  assert.match(output, /Python\*\* 60.0%/);
 });
 
 test("only replaces content inside the project markers", () => {
