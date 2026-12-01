@@ -34,11 +34,11 @@ test("sorts eligible original repositories by latest push and limits the list", 
     ["newest", "middle", "seventh"],
   );
   assert.doesNotMatch(rendered, /\/shentonyan\/(private|archived|shentonyan|fork|older)[),\]]/);
-  assert.match(rendered, /updated 2026-11-25/);
-  assert.equal(rendered.split("\n").length, 3);
+  assert.match(rendered, /TypeScript · 2026-11-25/);
+  assert.equal(rendered.match(/^- /gm).length, 3);
 });
 
-test("renders descriptions, language badges, and safe homepage links", () => {
+test("renders descriptions, language names, and safe homepage links", () => {
   const rendered = renderRecentProjects([
     repository("demo", "2026-11-26T12:00:00Z", {
       description: "A <script>alert(1)</script> & [demo]. · Built with Manus",
@@ -49,19 +49,19 @@ test("renders descriptions, language badges, and safe homepage links", () => {
 
   assert.match(rendered, /A &lt;script&gt;alert\(1\)&lt;\/script&gt; &amp; \\\[demo\\\]/);
   assert.doesNotMatch(rendered, /Built with Manus/);
-  assert.match(rendered, /\\\[demo\\\]; \[live demo\]\(https:\/\/example\.com\/demo_%28test%29\)/);
-  assert.doesNotMatch(rendered, /\\\[demo\\\]\.;/);
-  assert.match(rendered, /badge\/Python-3776AB/);
+  assert.ok(rendered.includes("[Project site](https://example.com/demo_%28test%29)"));
+  assert.match(rendered, /Python · 2026-11-26/);
+  assert.doesNotMatch(rendered, /shields\.io/);
   assert.doesNotMatch(rendered, /<script>/);
 });
 
-test("uses an honest fallback and avoids duplicated punctuation", () => {
+test("omits missing descriptions and languages and ignores an unsafe homepage", () => {
   const rendered = renderRecentProjects([
-    repository("new-project", "2026-11-26T12:00:00Z", { description: null }),
+    repository("new-project", "2026-11-26T12:00:00Z", { description: null, language: null, homepage: "javascript:test" }),
     repository("finished", "2026-11-25T12:00:00Z", { description: "Finished。" }),
   ]);
 
-  assert.match(rendered, /Recent experiments and development\./);
+  assert.equal(rendered.split("\n")[0], "- [new-project](https://github.com/shentonyan/new-project) · 2026-11-26");
   assert.match(rendered, /Finished。/);
   assert.doesNotMatch(rendered, /Finished。\.|Finished\.\./);
 });

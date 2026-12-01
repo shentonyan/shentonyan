@@ -9,6 +9,10 @@ it — hence this file.
 
 Source project: <https://github.com/bas3line/ascii>
 
+The profile cover (`shenton-earthrise.gif`) pairs this recording with a
+typographic nameplate. `shenton-earthrise-still.png` is the still version
+for readers who prefer reduced motion.
+
 ---
 
 MIT License

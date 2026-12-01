@@ -1,83 +1,50 @@
-# Shenton (Shentao) Yan
+<h1>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner/shenton-earthrise-still.png">
+    <img src="assets/banner/shenton-earthrise.gif" alt="Shenton Yan, Hong Kong. An ASCII Earth rises above the lunar horizon." width="100%">
+  </picture>
+</h1>
 
-I'm a postgraduate student in **Low-Altitude Economics** at The Hong Kong Polytechnic University. I study why delivery drones have to wait to land and how to design auctions for construction waste in Shenzhen.
+I’m **Shenton (Shentao) Yan**, a postgraduate student in Low-Altitude Economics at The Hong Kong Polytechnic University. I study queues at drone landing sites and how auction rules shape recyclers’ bids for construction and demolition waste in Shenzhen.
 
-[Agent voting experiments][pol2-agent-ballot] · [Cyber-Physical Internet dataset][cpi-research-dataset] · [All repositories][repository list]
+I studied Supply Chain Management at Shenzhen University. I write in English and Chinese.
 
-<p align="center">
-  <a href="https://ascii.rest/earthrise/"><img src="assets/banner/earthrise-ascii-rest.gif" width="720" alt="The Earth rises over a cratered lunar horizon in animated ASCII halftone dots."></a>
-</p>
+## Selected work
 
-I studied Supply Chain Management at Shenzhen University before moving into operations research and mechanism design. On GitHub, I also explore blockchain standards and multi-agent AI. I write in English and Chinese.
+**[BidLab](https://shentonyan.github.io/auction-gan-lab/)**<br>
+Switch between first- and second-price auctions, add bidders, and see how the simulated bids change. [Auction simulator source](https://github.com/shentonyan/auction-gan-lab)
 
----
+**[PoL2 Agent Ballot](https://shentonyan.github.io/pol2-agent-ballot/)**<br>
+Agents cast sealed votes. Once voting closes, anyone can recompute the tally. [Ballot protocol and code](https://github.com/shentonyan/pol2-agent-ballot)
 
-<h2 align="center">🔭 Recent projects</h2>
-<p align="center"><sub>Auto-updated from GitHub</sub></p>
+**[Reverse-Engineer a Paper](https://shentonyan.github.io/reverse-engineer-a-paper/)**<br>
+Each coloured square stands for one sentence. Scroll to see how the sentences fit together into a scientific argument. [Bilingual explainer source](https://github.com/shentonyan/reverse-engineer-a-paper)
+
+## Research notebooks
+
+**Urban logistics.** [ExpoRide](https://github.com/shentonyan/ExpoRide) compares travel time and estimated pollution exposure on simulated delivery routes in Hong Kong. I keep a [Cyber-Physical Internet reading list](https://github.com/shentonyan/cpi-research-dataset) on how digital decisions translate into physical freight movements.
+
+**Agent governance.** I contribute to the PoL2 documents at [NaturalDAO](https://github.com/naturaldao/NaturalDAO). The [governance compiler](https://github.com/shentonyan/pol2-governance-compiler) turns those documents into checkable rules. Related experiments include [honesty probes](https://github.com/shentonyan/pol2-jev-honesty), an [audit harness](https://github.com/shentonyan/agent-governance-lab), and the [PoL2 workbench](https://github.com/shentonyan/pol2-laya-studio).
+
+<details>
+<summary><strong>Recent repository updates</strong></summary>
 
 <!-- recent-projects:start -->
-- [continuous-curvature](https://github.com/shentonyan/continuous-curvature), Recent experiments and development. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) <sub>updated 2026-11-30</sub>
-- [dao-governance-replication](https://github.com/shentonyan/dao-governance-replication), Recent experiments and development. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) <sub>updated 2026-11-29</sub>
-- [pol2-agent-ballot](https://github.com/shentonyan/pol2-agent-ballot), IVXV-inspired sealed, auditable ballots for agent decisions in PoL2 / NaturalDAO. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) <sub>updated 2026-11-29</sub>
-- [reverse-engineer-a-paper](https://github.com/shentonyan/reverse-engineer-a-paper), Scroll-driven bilingual explainer on writing science papers; [live demo](https://shentonyan.github.io/reverse-engineer-a-paper/) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat&logo=javascript&logoColor=black) <sub>updated 2026-11-29</sub>
-- [auction-gan-lab](https://github.com/shentonyan/auction-gan-lab), Recent experiments and development. ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat&logo=javascript&logoColor=black) <sub>updated 2026-11-29</sub>
-- [ExpoRide](https://github.com/shentonyan/ExpoRide), Privacy-preserving, exposure-aware routing and incentives for food-delivery cyclists. ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) <sub>updated 2026-11-28</sub>
+- [continuous-curvature](https://github.com/shentonyan/continuous-curvature) · Python · 2026-11-30
+- [dao-governance-replication](https://github.com/shentonyan/dao-governance-replication) · Python · 2026-11-29
+- [pol2-agent-ballot](https://github.com/shentonyan/pol2-agent-ballot) · Python · 2026-11-29<br>
+  IVXV-inspired sealed, auditable ballots for agent decisions in PoL2 / NaturalDAO
+- [reverse-engineer-a-paper](https://github.com/shentonyan/reverse-engineer-a-paper) · JavaScript · 2026-11-29<br>
+  Scroll-driven bilingual explainer on writing science papers · [Project site](https://shentonyan.github.io/reverse-engineer-a-paper/)
+- [auction-gan-lab](https://github.com/shentonyan/auction-gan-lab) · JavaScript · 2026-11-29
+- [ExpoRide](https://github.com/shentonyan/ExpoRide) · Python · 2026-11-28<br>
+  Privacy-preserving, exposure-aware routing and incentives for food-delivery cyclists
 <!-- recent-projects:end -->
 
----
+</details>
 
-<h2 align="center">🧪 Research threads</h2>
-<p align="center"><sub>Not all of them repositories yet</sub></p>
-
-|  |  |
-| --- | --- |
-| Low-altitude logistics: network design, congestion at landing points, and resilience in megacity drone delivery | Multi-agent AI and its governance — I've been reading the Ethereum standards for agent memory, including ERC-8350 |
-| Auction and market design for construction and demolition waste trading in Shenzhen, including a differentiable mechanism-design benchmark | Community co-governance with [NaturalDAO], where I contribute to the PoL2 documents |
-|  | Cyber-Physical Internet: a source-traceable literature map of digital–physical integration in logistics |
+[Browse all repositories](https://github.com/shentonyan?tab=repositories)
 
 ---
 
-<h2 align="center">🗂️ And a few more</h2>
-
-| Project |  |  |
-| --- | --- | --- |
-| [pol2-governance-compiler] | turns PoL2 governance documents into checkable rules | ![python] |
-| [pol2-jev-honesty] | honesty probes for typed-decision models | ![python] |
-| [pol2-laya-studio] | a workbench for the PoL2 experiments | ![python] |
-| [agent-governance-lab] | an auditable harness for experiments on agent governance artifacts | ![python] |
-| [cpi-research-dataset] | a source-traceable index of Cyber-Physical Internet research |  |
-
-Older coursework, experiments, and forks are in the [repository list].
-
-<div align="center">
-
-<img height="150" src="https://github-stats-extended.vercel.app/api?username=shentonyan&show_icons=true&hide_border=true&theme=transparent&hide_title=true" alt="GitHub stats">
-<img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shentonyan&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages">
-
-</div>
-
----
-
-<sub>Banner: <b>earthrise</b> from <a href="https://ascii.rest/earthrise/">ascii.rest</a> by <a href="https://github.com/bas3line">@bas3line</a>, MIT licensed — notice in <a href="assets/banner/NOTICE.md">assets/banner</a>. An independent ASCII earthrise renderer of my own lives in <a href="assets/earthrise/">assets/earthrise</a>.</sub>
-
-[sealed-bid-award-erc]:https://github.com/shentonyan/sealed-bid-award-erc
-[veil-tender]:https://github.com/shentonyan/veil-tender
-[pol2-agent-ballot]:https://github.com/shentonyan/pol2-agent-ballot
-[subq-decision-lab]:https://github.com/shentonyan/subq-decision-lab
-[autoscientists]:https://github.com/shentonyan/autoscientists
-[dao-governance-replication]:https://github.com/shentonyan/dao-governance-replication
-[pol2-governance-compiler]:https://github.com/shentonyan/pol2-governance-compiler
-[pol2-jev-honesty]:https://github.com/shentonyan/pol2-jev-honesty
-[pol2-laya-studio]:https://github.com/shentonyan/pol2-laya-studio
-[agent-governance-lab]:https://github.com/shentonyan/agent-governance-lab
-[cpi-research-dataset]:https://github.com/shentonyan/cpi-research-dataset
-[NaturalDAO]:https://github.com/naturaldao/NaturalDAO
-[repository list]:https://github.com/shentonyan?tab=repositories
-[shentonyan.github.io]:https://shentonyan.github.io
-
-[python]:https://img.shields.io/badge/Python-161b22?style=flat&logo=python&logoColor=3776ab
-[solidity]:https://img.shields.io/badge/Solidity-161b22?style=flat&logo=solidity&logoColor=white
-[ethereum]:https://img.shields.io/badge/Ethereum-161b22?style=flat&logo=ethereum&logoColor=8c8cff
-[typescript]:https://img.shields.io/badge/TypeScript-161b22?style=flat&logo=typescript&logoColor=3178c6
-[lean]:https://img.shields.io/badge/Lean%204-161b22?style=flat&logo=lean&logoColor=white
-[latex]:https://img.shields.io/badge/LaTeX-161b22?style=flat&logo=latex&logoColor=008080
+<sub>Cover animation adapted from <a href="https://ascii.rest/earthrise/">earthrise</a> by <a href="https://github.com/bas3line">@bas3line</a> · <a href="assets/banner/NOTICE.md">MIT notice</a> · <a href="assets/earthrise/">My ASCII renderer</a></sub>
