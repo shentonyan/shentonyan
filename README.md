@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-I’m **Shenton (Shentao) Yan**, a postgraduate student in Low-Altitude Economics at The Hong Kong Polytechnic University. I study queues at drone landing sites and auction design for construction and demolition waste in Shenzhen. I studied Supply Chain Management at Shenzhen University and write in English and Chinese.
+I’m **Shenton (Shentao) Yan**, a postgraduate student in Low-Altitude Economics at The Hong Kong Polytechnic University. I studied in English and Chinese.
 
 My research tools include `Python`, `Solidity`, `R` and `MATLAB`.
 
