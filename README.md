@@ -10,11 +10,11 @@ I’m **Shenton (Shentao) Yan**, a postgraduate student in Low-Altitude Economic
 My research tools include `Python`, `Solidity`, `R` and `MATLAB`.
 
 <!-- github-overview:start -->
-[**24 stars received**](https://github.com/shentonyan?tab=repositories&sort=stargazers) across [**78 public repositories**](https://github.com/shentonyan?tab=repositories) · [**206** public repos starred by me](https://github.com/shentonyan?tab=stars)
+[**24 stars received**](https://github.com/shentonyan?tab=repositories&sort=stargazers) across [**79 public repositories**](https://github.com/shentonyan?tab=repositories) · [**208** public repos starred by me](https://github.com/shentonyan?tab=stars)
 
 <img src="assets/language-share.svg" alt="Language distribution by code size across public non-fork repositories" width="100%" height="8">
 
-<sub>Languages by code size · HTML 28.1% · Python 27.0% · TypeScript 13.0% · JavaScript 9.5% · TeX 8.3% · Jupyter Notebook 6.0% · Other 8.1%</sub>
+<sub>Languages by code size · HTML 27.8% · Python 26.6% · TypeScript 12.8% · JavaScript 10.4% · TeX 8.1% · Jupyter Notebook 6.0% · Other 8.3%</sub>
 <!-- github-overview:end -->
 
 ## Projects
@@ -49,6 +49,10 @@ My research tools include `Python`, `Solidity`, `R` and `MATLAB`.
 <p><a href="https://github.com/shentonyan/agent-governance-lab"><img src="assets/languages/python.svg" alt="Python" title="Python" align="middle" width="40" height="40"> &nbsp;<strong>Agent Governance Lab</strong></a> · Run and audit experiments on agent governance.</p>
 
 <p><a href="https://github.com/shentonyan/cpi-research-dataset"><img src="assets/languages/html5.svg" alt="HTML" title="HTML" align="middle" width="40" height="40"> &nbsp;<strong>Cyber-Physical Internet Dataset</strong></a> · Trace research on digital routing and physical freight back to its sources.</p>
+
+<p><a href="https://github.com/shentonyan/Cathay-Hackathon-2026-TeamE507"><img src="assets/languages/javascript.svg" alt="JavaScript" title="JavaScript" align="middle" width="40" height="40"> &nbsp;<strong>Cathay-Hackathon-2026-TeamE507</strong></a> · Cathay Hackathon 2026 E507 团队代码与演示 | Team E507 code, experiments and demos</p>
+
+<p><a href="https://github.com/shentonyan/marxist-genealogy"><img src="assets/languages/javascript.svg" alt="JavaScript" title="JavaScript" align="middle" width="40" height="40"> &nbsp;<strong>marxist-genealogy</strong></a> · 马克思主义者的传承谱系与各国名录：依据中文马克思主义文库整理的交互式谱系图与人物目录</p>
 <!-- projects:end -->
 
 [All repositories](https://github.com/shentonyan?tab=repositories)
