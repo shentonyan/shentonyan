@@ -10,7 +10,7 @@ I’m **Shenton (Shentao) Yan**, a postgraduate student in Low-Altitude Economic
 My research tools include `Python`, `Solidity`, `R` and `MATLAB`.
 
 <!-- github-overview:start -->
-[**24 stars received**](https://github.com/shentonyan?tab=repositories&sort=stargazers) across [**79 public repositories**](https://github.com/shentonyan?tab=repositories) · [**208** public repos starred by me](https://github.com/shentonyan?tab=stars)
+[**24 stars received**](https://github.com/shentonyan?tab=repositories&sort=stargazers) across [**80 public repositories**](https://github.com/shentonyan?tab=repositories) · [**212** public repos starred by me](https://github.com/shentonyan?tab=stars)
 
 <img src="assets/language-share.svg" alt="Language distribution by code size across public non-fork repositories" width="100%" height="8">
 
