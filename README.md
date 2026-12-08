@@ -17,7 +17,19 @@ My research tools include `Python`, `Solidity`, `R` and `MATLAB`.
 <sub>Languages by code size · HTML 27.8% · Python 26.6% · TypeScript 12.8% · JavaScript 10.4% · TeX 8.1% · Jupyter Notebook 6.0% · Other 8.3%</sub>
 <!-- github-overview:end -->
 
-## Projects
+## Research directions · 研究方向
+
+| Direction | Start here |
+| --- | --- |
+| Low-altitude economics and transport · 低空经济与交通物流 | [ExpoRide](https://github.com/shentonyan/ExpoRide) compares delivery routes and rider exposure. The [Cyber-Physical Internet dataset](https://github.com/shentonyan/cpi-research-dataset) maps the literature on freight networks. |
+| Market design and operations research · 市场设计与运筹 | [BidLab](https://github.com/shentonyan/auction-gan-lab) explores bidding under different auction rules. [Stable Matching Lab](https://github.com/shentonyan/stable-matching-lab) studies stability and welfare in matching markets. |
+| PoL2 and agent governance · PoL2 与智能体治理 | [NaturalDAO](https://github.com/naturaldao/NaturalDAO) sets out the protocols. [PoL2 Agent Ballot](https://github.com/shentonyan/pol2-agent-ballot) implements verifiable voting, and [DAO Governance Replication](https://github.com/shentonyan/dao-governance-replication) reproduces a deliberation study. |
+
+[**Project directory · 按方向浏览项目 →**](https://github.com/shentonyan/shentonyan/blob/main/PROJECTS.md)
+
+<details>
+<summary>Featured and recent projects · 精选与近期项目</summary>
+
 
 <!-- projects:start -->
 <p><a href="https://github.com/shentonyan/auction-gan-lab"><img src="assets/languages/javascript.svg" alt="JavaScript" title="JavaScript" align="middle" width="40" height="40"> &nbsp;<strong>BidLab</strong></a> · See how bids change when you switch auction rules.</p>
@@ -54,6 +66,8 @@ My research tools include `Python`, `Solidity`, `R` and `MATLAB`.
 
 <p><a href="https://github.com/shentonyan/marxist-genealogy"><img src="assets/languages/javascript.svg" alt="JavaScript" title="JavaScript" align="middle" width="40" height="40"> &nbsp;<strong>marxist-genealogy</strong></a> · 马克思主义者的传承谱系与各国名录：依据中文马克思主义文库整理的交互式谱系图与人物目录</p>
 <!-- projects:end -->
+
+</details>
 
 [All repositories](https://github.com/shentonyan?tab=repositories)
 

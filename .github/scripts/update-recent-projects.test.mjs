@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { renderDirectory } from "./project-directory.mjs";
 import { updateReadme } from "./update-recent-projects.mjs";
 import { loadOverview, languageBreakdown, renderOverview, renderProjects } from "./profile-overview.mjs";
 
@@ -43,6 +44,20 @@ test("counts stars across all public pages and ranks language bytes from non-for
   assert.match(output, /100 public repositories/);
   assert.match(renderProjects("user", data.repositories), /alt="Python".*PoL2 Laya Studio/);
   assert.match(output, /Python 60.0%/);
+});
+
+test("directory groups originals, forks and archives, and only lists confirmed public repositories", () => {
+  const repo = (name, attrs = {}) => ({ name, private: false, topics: ["portfolio-market-design"], ...attrs });
+  const md = renderDirectory("user", [
+    repo("bid"), repo("forked", { fork: true }), repo("retired", { archived: true }),
+    repo("new", { topics: [] }), repo("sensitive", { private: true }), { name: "unknown" },
+  ]);
+  assert.match(md, /4 public repositories/);
+  assert.match(md, /Market design[\s\S]*\[bid\]/);
+  assert.match(md, /Forks \(1\)[\s\S]*\[forked\]/);
+  assert.match(md, /Awaiting a topic[\s\S]*\[new\]/);
+  assert.match(md, /Archived[\s\S]*\[retired\]/);
+  assert.doesNotMatch(md, /sensitive|unknown/);
 });
 
 test("only replaces content inside the project markers", () => {

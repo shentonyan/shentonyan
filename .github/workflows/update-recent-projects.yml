@@ -33,11 +33,11 @@ jobs:
 
       - name: Commit changes
         run: |
-          if git diff --quiet -- README.md assets/language-share.svg; then
+          if git diff --quiet -- README.md PROJECTS.md assets/language-share.svg; then
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/language-share.svg
+          git add README.md PROJECTS.md assets/language-share.svg
           git commit -m "docs: refresh recent projects [skip ci]"
           git push

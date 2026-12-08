@@ -1,5 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
+import { renderDirectory } from "./project-directory.mjs";
 import { loadOverview, languageBreakdown, renderLanguageBar, renderOverview, renderProjects } from "./profile-overview.mjs";
 
 const USERNAME = process.env.PROFILE_USERNAME || "shentonyan";
@@ -43,6 +44,7 @@ export async function refreshProfile(request = getJson) {
   const readme = await readFile(README_URL, "utf8");
   const overview = updateReadme(readme, renderOverview(USERNAME, repositories, breakdown, starredCount), "github-overview");
   const updated = updateReadme(overview, renderProjects(USERNAME, repositories));
+  await writeFile(new URL("../../PROJECTS.md", import.meta.url), renderDirectory(USERNAME, repositories));
   await writeFile(LANGUAGE_BAR, renderLanguageBar(breakdown));
   if (updated !== readme) await writeFile(README_URL, updated);
 }
