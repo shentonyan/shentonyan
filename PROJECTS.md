@@ -93,7 +93,6 @@
 - [amtown-unet](https://github.com/shentonyan/amtown-unet)
 - [Answers-for-AAE5303](https://github.com/shentonyan/Answers-for-AAE5303)
 - [bitcoin-flow-monitor](https://github.com/shentonyan/bitcoin-flow-monitor)
-- [continuous-curvature](https://github.com/shentonyan/continuous-curvature)
 - [COVID-19-NetLogo-](https://github.com/shentonyan/COVID-19-NetLogo-)
 - [dice6-3d](https://github.com/shentonyan/dice6-3d)
 - [star-isles](https://github.com/shentonyan/star-isles)
@@ -152,6 +151,10 @@
 - [wtable-lm](https://github.com/shentonyan/wtable-lm)
 
 </details>
+
+## Awaiting a topic · 待分类
+
+- [continuous-curvature](https://github.com/shentonyan/continuous-curvature)
 
 ## Archived · 已归档
 
