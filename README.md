@@ -14,7 +14,7 @@ My research tools include `Python`, `Solidity`, `R` and `MATLAB`.
 
 <img src="assets/language-share.svg" alt="Language distribution by code size across public non-fork repositories" width="100%" height="8">
 
-<sub>Languages by code size · HTML 27.8% · Python 26.6% · TypeScript 12.8% · JavaScript 10.4% · TeX 8.1% · Jupyter Notebook 6.0% · Other 8.3%</sub>
+<sub>Languages by code size · HTML 27.8% · Python 26.6% · TypeScript 12.8% · JavaScript 10.4% · TeX 8.1% · Jupyter Notebook 6.0% · Other 8.2%</sub>
 <!-- github-overview:end -->
 
 ## Research directions · 研究方向
