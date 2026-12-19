@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="184" viewBox="0 0 880 184" role="img">
+  <title>Agent B bids 40 and wins. First price pays 40. Second price pays 55.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.55">
+      <stop stop-color="#091322"/>
+      <stop offset="0.53" stop-color="#101e36"/>
+      <stop offset="1" stop-color="#1b2041"/>
+    </linearGradient>
+    <pattern id="dot" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r=".8" fill="#a6bddc" opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="880" height="184" fill="url(#bg)" rx="12"/>
+  <rect width="880" height="184" fill="url(#dot)" rx="12"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="29" y="31" fill="#bfcee2" font-size="13" font-weight="700" text-anchor="start" letter-spacing="1.7">BIDS FOR ONE TASK</text>
+    <text x="29" y="68" fill="#d5dfef" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">Agent A</text>
+    <text x="131" y="70" fill="#d5dfef" font-size="21" font-weight="700" text-anchor="end" letter-spacing="0">70</text>
+    <circle cx="157" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="168.2" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="179.4" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="190.6" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="201.8" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="213" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="224.2" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="235.4" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="246.6" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="257.8" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="269" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="280.2" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="291.4" cy="63" r="3.7" fill="#d5dfef"/>
+    <circle cx="302.6" cy="63" r="3.7" fill="#d5dfef"/>
+    <text x="29" y="111" fill="#68ead6" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">Agent B</text>
+    <text x="131" y="113" fill="#68ead6" font-size="21" font-weight="700" text-anchor="end" letter-spacing="0">40</text>
+    <circle cx="157" cy="106" r="3.7" fill="#68ead6"/>
+    <circle cx="168.2" cy="106" r="3.7" fill="#68ead6"/>
+    <circle cx="179.4" cy="106" r="3.7" fill="#68ead6"/>
+    <circle cx="190.6" cy="106" r="3.7" fill="#68ead6"/>
+    <circle cx="201.8" cy="106" r="3.7" fill="#68ead6"/>
+    <circle cx="213" cy="106" r="3.7" fill="#68ead6"/>
+    <circle cx="224.2" cy="106" r="3.7" fill="#68ead6"/>
+    <circle cx="235.4" cy="106" r="3.7" fill="#68ead6"/>
+    <circle cx="246.6" cy="106" r="3.7" fill="#344460"/>
+    <circle cx="257.8" cy="106" r="3.7" fill="#344460"/>
+    <circle cx="269" cy="106" r="3.7" fill="#344460"/>
+    <circle cx="280.2" cy="106" r="3.7" fill="#344460"/>
+    <circle cx="291.4" cy="106" r="3.7" fill="#344460"/>
+    <circle cx="302.6" cy="106" r="3.7" fill="#344460"/>
+    <text x="29" y="154" fill="#bcb2ff" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">Agent C</text>
+    <text x="131" y="156" fill="#bcb2ff" font-size="21" font-weight="700" text-anchor="end" letter-spacing="0">55</text>
+    <circle cx="157" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="168.2" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="179.4" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="190.6" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="201.8" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="213" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="224.2" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="235.4" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="246.6" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="257.8" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="269" cy="149" r="3.7" fill="#bcb2ff"/>
+    <circle cx="280.2" cy="149" r="3.7" fill="#344460"/>
+    <circle cx="291.4" cy="149" r="3.7" fill="#344460"/>
+    <circle cx="302.6" cy="149" r="3.7" fill="#344460"/>
+    <path d="M337 24 L337 160" stroke="#394969" stroke-width="1" fill="none"/>
+    <text x="371" y="40" fill="#f5f8ff" font-size="23" font-weight="700" text-anchor="start" letter-spacing="-0.4">Agent B wins with the lowest bid.</text>
+    <text x="372" y="78" fill="#f5f8ff" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">First price</text>
+    <text x="370" y="129" fill="#68ead6" font-size="52" font-weight="700" text-anchor="start" letter-spacing="-1.5">40</text>
+    <text x="372" y="156" fill="#bfcee2" font-size="16" font-weight="500" text-anchor="start" letter-spacing="0">B’s own bid</text>
+    <text x="617" y="78" fill="#f5f8ff" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">Second price</text>
+    <text x="615" y="129" fill="#bcb2ff" font-size="52" font-weight="700" text-anchor="start" letter-spacing="-1.5">55</text>
+    <text x="617" y="156" fill="#bfcee2" font-size="16" font-weight="500" text-anchor="start" letter-spacing="0">Second-lowest bid</text>
+    <path d="M583 65 L583 159" stroke="#394969" stroke-width="1" fill="none"/>
+  </g>
+</svg>

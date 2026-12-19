@@ -53,7 +53,7 @@ const colors = {
   NetLogo: "#ff6375", R: "#198CE7", MATLAB: "#e16737",
 };
 
-async function listPublicPages(path, getJson) {
+export async function listPublicPages(path, getJson) {
   const records = [];
   const url = new URL(path, "https://api.github.com");
   url.searchParams.set("per_page", "100");

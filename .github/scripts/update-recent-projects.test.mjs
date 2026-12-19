@@ -1,7 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { mkdtemp, readFile, readdir, rm, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join, sep } from "node:path";
+import { pathToFileURL } from "node:url";
 import { renderDirectory } from "./project-directory.mjs";
-import { updateReadme } from "./update-recent-projects.mjs";
+import { refreshDirectory } from "./update-recent-projects.mjs";
 import { loadOverview, languageBreakdown, renderOverview, renderProjects } from "./profile-overview.mjs";
 
 test("merges curated and recent projects into one illustrated list", () => {
@@ -60,13 +64,20 @@ test("directory groups originals, forks and archives, and only lists confirmed p
   assert.doesNotMatch(md, /sensitive|unknown/);
 });
 
-test("only replaces content inside the project markers", () => {
-  const readme = "before\n<!-- projects:start -->\nold\n<!-- projects:end -->\nafter\n";
-  const updated = updateReadme(readme, "new");
-
-  assert.equal(
-    updated,
-    "before\n<!-- projects:start -->\nnew\n<!-- projects:end -->\nafter\n",
-  );
-  assert.throws(() => updateReadme("without markers", "new"), /markers are missing/);
+test("the daily refresh writes only PROJECTS.md and leaves the curated profile intact", async t => {
+  const dir = await mkdtemp(join(tmpdir(), "profile-directory-"));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const readme = join(dir, "README.md");
+  const original = "# Selected research\n";
+  await writeFile(readme, original);
+  const request = async path => {
+    assert.match(path, /^\/users\/[^/]+\/repos\?/);
+    return [{ name: "public-project", private: false }, { name: "private-project", private: true }];
+  };
+  await refreshDirectory(request, pathToFileURL(dir + sep));
+  assert.deepEqual((await readdir(dir)).sort(), ["PROJECTS.md", "README.md"]);
+  assert.equal(await readFile(readme, "utf8"), original);
+  const directory = await readFile(join(dir, "PROJECTS.md"), "utf8");
+  assert.match(directory, /public-project/);
+  assert.doesNotMatch(directory, /private-project/);
 });
