@@ -1,6 +1,6 @@
 # Project directory · 项目目录
 
-80 public repositories. The topic links show the matching repositories you can access on GitHub.
+81 public repositories. The topic links show the matching repositories you can access on GitHub.
 
 新增仓库时，在仓库的 About → Topics 中添加下列一个方向标签。公开项目会在下次每日更新时归入对应栏目。
 
@@ -155,6 +155,7 @@
 ## Awaiting a topic · 待分类
 
 - [continuous-curvature](https://github.com/shentonyan/continuous-curvature)
+- [RoomFlight-JEPA](https://github.com/shentonyan/RoomFlight-JEPA)
 
 ## Archived · 已归档
 
